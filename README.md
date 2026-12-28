@@ -23,7 +23,26 @@ Version **1.0.0-rc3** is a release candidate. Both ZIPs contain the SDK, the sof
 
 Both editions simulate both connections. Choose by the **board** you intend to program. Use the named release ZIPs above. GitHub's green Code button and automatically generated source archives contain just this public guide and website.
 
-[Quick start](#quick-start) · [Your first app](#your-first-app) · [API](#application-api) · [Networking](#networking) · [Hardware](#deploy-to-spear) · [Timing](#simulation-and-timing) · [Troubleshooting](#troubleshooting)
+[Quick start](#quick-start) · [SPEAR specs](#spear-specifications) · [Your first app](#your-first-app) · [API](#application-api) · [Networking](#networking) · [Deployment](#deploy-to-spear) · [Timing](#simulation-and-timing) · [Troubleshooting](#troubleshooting)
+
+## SPEAR specifications
+
+The **PCBA V02 development kit** runs applications onboard and serves a local dashboard for live video, recordings, orientation and battery readings.
+
+| Component | Hardware and SDK firmware |
+| --- | --- |
+| Processor | STM32H563 · Arm Cortex-M33 configured for 32 MHz in this firmware |
+| On-chip memory | 640 KiB SRAM and 2 MiB flash, with 16 KiB of flash reserved for settings |
+| External memory | 32 MiB SDRAM, including a 16 MiB application workspace |
+| Network | Ethernet by default. The dual-interface kit adds Wi-Fi HaLow with manual switching. |
+| Setup and debug | USB serial for network setup and ST-LINK over SWD for programming |
+| Visible camera | 5 MP OV5640 with autofocus. JPEG photos at 640 × 480, 1280 × 960 or 2592 × 1944. |
+| Live view | MJPEG at 160 × 120, 320 × 240 or 640 × 480 |
+| SD storage | FAT16 or FAT32. JPEG photos and 640 × 480 `.MJP` clips targeting up to 4 fps. |
+| Motion | Three-axis accelerometer and three-axis gyroscope with relative orientation tracking |
+| Power | USB bench power and BQ25628E battery voltage and current monitoring. Charging is off at startup. |
+
+The development kit uses the visible camera only. The thermal module is disconnected. The [simulator](#simulation-and-timing) generates synthetic images and sensor readings.
 
 ## Quick start
 

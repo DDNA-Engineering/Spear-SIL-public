@@ -11,7 +11,7 @@
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#top"><img src="mark.svg" width="36" height="36" alt="">SPEAR</a>
-<nav aria-label="Main"><a href="#downloads">Downloads</a><a href="#start">Quick start</a><a href="#hardware">Hardware</a></nav>
+<nav aria-label="Main"><a href="#downloads">Downloads</a><a href="#start">Quick start</a><a href="#specs">Specs</a><a href="#hardware">Deployment</a></nav>
 <a class="github" href="https://github.com/DDNA-Engineering/Spear-SIL-public"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path fill="currentColor" d="M12 .6a11.6 11.6 0 0 0-3.66 22.6c.6.11.8-.25.8-.56v-2.2c-3.23.7-3.91-1.39-3.91-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.8 1.2 1.8 1.2 1.04 1.78 2.72 1.27 3.38.97.1-.75.41-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.46-2.3 1.2-3.1-.12-.3-.52-1.48.12-3.06 0 0 .98-.31 3.2 1.19A11 11 0 0 1 12 6.17a11 11 0 0 1 2.91.38c2.22-1.5 3.2-1.19 3.2-1.19.64 1.58.24 2.76.12 3.06.74.8 1.2 1.83 1.2 3.1 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.23c0 .31.21.68.81.56A11.6 11.6 0 0 0 12 .6Z"/></svg> GitHub ↗</a>
 </div></header>
 <main id="top">
@@ -47,6 +47,33 @@
 <div class="code"><div class="tools">Simulator console <button class="copy" data-copy="motion">Copy</button></div><pre id="motion">motion 0 0 1000 45000 0 0</pre></div>
 <div class="hint">Type <b>quit</b> in the console to stop.</div>
 </div></div></section>
+<section class="wrap block" id="specs">
+<p class="eyebrow"><i></i>PCBA V02 &nbsp; / &nbsp; Development kit</p>
+<h2>SPEAR specifications</h2>
+<div class="specs">
+<div>
+<h3>Compute &amp; connectivity</h3>
+<dl>
+<dt>Processor</dt><dd>STM32H563 · Arm Cortex-M33<br>Configured for 32 MHz in the SDK</dd>
+<dt>On-chip memory</dt><dd>640 KiB SRAM · 2 MiB flash<br>16 KiB of flash reserved for settings</dd>
+<dt>External memory</dt><dd>32 MiB SDRAM, including a 16 MiB application workspace</dd>
+<dt>Network</dt><dd>Ethernet by default. Switch to Wi-Fi HaLow in the dual-interface kit.</dd>
+<dt>Setup &amp; debug</dt><dd>USB serial for network setup<br>ST-LINK over SWD for programming</dd>
+</dl>
+</div>
+<div>
+<h3>Imaging &amp; sensors</h3>
+<dl>
+<dt>Visible camera</dt><dd>5 MP OV5640 with autofocus<br>JPEG photos up to 2592 × 1944</dd>
+<dt>Live view</dt><dd>MJPEG stream<br>160 × 120, 320 × 240 or 640 × 480</dd>
+<dt>SD storage</dt><dd>FAT16 or FAT32 · JPEG photos and 640 × 480 <code>.MJP</code> clips targeting up to 4 fps</dd>
+<dt>Motion</dt><dd>Three-axis accelerometer and three-axis gyroscope with relative orientation tracking</dd>
+<dt>Power</dt><dd>USB bench power · BQ25628E battery voltage and current monitoring</dd>
+</dl>
+</div>
+</div>
+<p>The development kit uses the visible camera only. The thermal module is disconnected. The simulator generates synthetic images and sensor readings.</p>
+</section>
 <section class="wrap block" id="hardware">
 <div class="title"><h2>From simulation to SPEAR</h2><a href="https://github.com/DDNA-Engineering/Spear-SIL-public#your-first-app">Developer guide ↗</a></div>
 <div class="columns"><article><h3>01 &nbsp; Create your app</h3><p>Start with the C telemetry or C++ motion example. The SDK includes headers and compiled platform libraries. Your source stays on your machine.</p><a href="https://github.com/DDNA-Engineering/Spear-SIL-public#application-api">Explore the API ↗</a></article>
