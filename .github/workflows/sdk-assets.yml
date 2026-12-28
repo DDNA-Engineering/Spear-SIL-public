@@ -1,0 +1,24 @@
+name: Publish SDK assets
+on:
+  push:
+    branches: ['sdk-inbox/*']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.event.created && !github.event.deleted
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Verify assets and publish the matching public release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I .github/publish.py
+      - name: Acknowledge by removing the temporary transfer branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$GITHUB_REF_NAME"
