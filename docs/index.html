@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPEAR SDK + SIL | Kform developer downloads</title>
+<meta name="description" content="Download the free SPEAR SDK and software-in-the-loop simulator for Windows and Linux. Run a virtual SPEAR, develop C and C++ applications, and deploy to hardware.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><img src="mark.svg" width="36" height="36" alt="">SPEAR</a>
+<nav aria-label="Main"><a href="#downloads">Downloads</a><a href="#start">Quick start</a><a href="#hardware">Hardware</a></nav>
+<a class="github" href="https://github.com/DDNA-Engineering/Spear-SIL-public"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path fill="currentColor" d="M12 .6a11.6 11.6 0 0 0-3.66 22.6c.6.11.8-.25.8-.56v-2.2c-3.23.7-3.91-1.39-3.91-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.8 1.2 1.8 1.2 1.04 1.78 2.72 1.27 3.38.97.1-.75.41-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.46-2.3 1.2-3.1-.12-.3-.52-1.48.12-3.06 0 0 .98-.31 3.2 1.19A11 11 0 0 1 12 6.17a11 11 0 0 1 2.91.38c2.22-1.5 3.2-1.19 3.2-1.19.64 1.58.24 2.76.12 3.06.74.8 1.2 1.83 1.2 3.1 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.23c0 .31.21.68.81.56A11.6 11.6 0 0 0 12 .6Z"/></svg> GitHub ↗</a>
+</div></header>
+<main id="top">
+<section class="wrap hero">
+<div>
+<p class="eyebrow"><i></i>Developer release &nbsp; / &nbsp; v1.0.0-rc3</p>
+<h1>SPEAR SDK<br><span>+</span> Simulator</h1>
+<p class="intro">Build C and C++ applications for SPEAR. Run your code on a virtual Cortex-M33, then deploy it to the board with Ethernet or Wi-Fi HaLow.</p>
+<div class="actions"><a class="cta" href="https://github.com/DDNA-Engineering/Spear-SIL-public/releases/download/v1.0.0-rc3/SPEAR-SDK-1.0.0-rc3-Ethernet-HaLow.zip"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download SDK + SIL</a><a class="link" href="#start">Quick start ↓</a></div>
+<p class="meta">Free · Windows &amp; Linux x86-64 · ZIP 4.91 MB</p>
+</div>
+<figure><img src="board.svg" width="660" height="480" alt="Illustration of a virtual SPEAR with Ethernet, HaLow and Cortex-M33 callouts"><figcaption>FIG. 01 &nbsp; / &nbsp; Virtual SPEAR &nbsp; · &nbsp; Concept illustration</figcaption></figure>
+</section>
+<section class="wrap block" id="downloads">
+<div class="title"><h2>Downloads</h2><a href="https://github.com/DDNA-Engineering/Spear-SIL-public/releases">Release notes ↗</a></div>
+<p>Choose the connections you need on the physical board. Both kits simulate Ethernet and HaLow.</p>
+<div class="file"><div><strong>Ethernet + Wi-Fi HaLow</strong><span class="flag">Full kit</span></div><span class="size">v1.0.0-rc3 · 4.91 MB</span><a class="hash" aria-label="Ethernet + Wi-Fi HaLow SHA-256 checksum" href="https://github.com/DDNA-Engineering/Spear-SIL-public/releases/download/v1.0.0-rc3/SPEAR-SDK-1.0.0-rc3-Ethernet-HaLow.zip.sha256">SHA-256</a><a class="zip" href="https://github.com/DDNA-Engineering/Spear-SIL-public/releases/download/v1.0.0-rc3/SPEAR-SDK-1.0.0-rc3-Ethernet-HaLow.zip" aria-label="Download Ethernet + Wi-Fi HaLow ZIP">Download ZIP ↓</a></div>
+<div class="file"><div><strong>Ethernet only</strong></div><span class="size">v1.0.0-rc3 · 3.37 MB</span><a class="hash" aria-label="Ethernet only SHA-256 checksum" href="https://github.com/DDNA-Engineering/Spear-SIL-public/releases/download/v1.0.0-rc3/SPEAR-SDK-1.0.0-rc3-Ethernet.zip.sha256">SHA-256</a><a class="zip" href="https://github.com/DDNA-Engineering/Spear-SIL-public/releases/download/v1.0.0-rc3/SPEAR-SDK-1.0.0-rc3-Ethernet.zip" aria-label="Download Ethernet only ZIP">Download ZIP ↓</a></div>
+</section>
+<section id="start"><div class="wrap block steps">
+<div><p class="eyebrow"><i></i> Quick start</p><h2>Run your first demo</h2>
+<p>All you need is 64-bit Python 3.11 or newer with pip and virtual environment support. The Arm motion demo is precompiled.</p>
+<ol><li>Verify the ZIP against its SHA-256 file, then extract it. Open a terminal inside the extracted SDK folder.</li>
+<li>Run the commands for your operating system. Open <a href="http://127.0.0.1:8766/">the local dashboard ↗</a> once the simulator starts.</li>
+<li>In the running simulator, enter the motion command below. Open <strong>SD card</strong> in the dashboard to see the saved photo.</li></ol></div>
+<div class="terminal">
+<div class="tools"><div role="group" aria-label="Operating system"><button data-os="win" aria-pressed="true">Windows</button><button data-os="linux" aria-pressed="false">Linux</button></div><button class="copy" data-copy="commands">Copy</button></div>
+<div class="code"><div id="shell">PowerShell</div><pre id="commands">python -m venv .venv
+.\.venv\Scripts\python.exe sdk.py verify
+.\.venv\Scripts\python.exe -m pip install -r requirements-arm.txt
+.\.venv\Scripts\python.exe spear.py --arm --halow --port 8766</pre></div>
+<div class="code"><div class="tools">Simulator console <button class="copy" data-copy="motion">Copy</button></div><pre id="motion">motion 0 0 1000 45000 0 0</pre></div>
+<div class="hint">Type <b>quit</b> in the console to stop.</div>
+</div></div></section>
+<section class="wrap block" id="hardware">
+<div class="title"><h2>From simulation to SPEAR</h2><a href="https://github.com/DDNA-Engineering/Spear-SIL-public#your-first-app">Developer guide ↗</a></div>
+<div class="columns"><article><h3>01 &nbsp; Create your app</h3><p>Start with the C telemetry or C++ motion example. The SDK includes headers and compiled platform libraries. Your source stays on your machine.</p><a href="https://github.com/DDNA-Engineering/Spear-SIL-public#application-api">Explore the API ↗</a></article>
+<article><h3>02 &nbsp; Check timing</h3><p>The Arm SIL estimates callback time at 32 MHz. Compare cycles and overruns with a physical board using the included calibration tool.</p><a href="https://github.com/DDNA-Engineering/Spear-SIL-public#simulation-and-timing">Timing and limits ↗</a></article>
+<article><h3>03 &nbsp; Program the board</h3><p>Build a complete firmware image with Arm GNU 13.3.Rel1. Use ST-LINK to program the STM32H563, then connect over the network.</p><a href="https://github.com/DDNA-Engineering/Spear-SIL-public#deploy-to-spear">Board instructions ↗</a></article></div>
+<aside><strong>Before using the radio</strong> &nbsp; The included EU reference configuration is marked <b>Not Certified</b>. Verify the fitted module, region, antenna and approved RF settings before transmitting.</aside>
+</section></main>
+<footer><div class="wrap"><strong>Kform SPEAR</strong><a href="https://github.com/DDNA-Engineering/Spear-SIL-public#distribution-and-support">Terms &amp; notices</a><a href="https://github.com/DDNA-Engineering/Spear-SIL-public/issues">Report an issue ↗</a></div></footer>
+</body></html>
