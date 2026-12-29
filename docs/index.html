@@ -2,51 +2,95 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SPEAR SDK + SIL | Kform developer downloads</title>
-<meta name="description" content="Download the free SPEAR SDK and software-in-the-loop simulator for Windows and Linux. Run a virtual SPEAR, develop C and C++ applications, and deploy to hardware.">
-<link rel="icon" href="mark.svg" type="image/svg+xml">
+<title>Kform SPEAR | SDK downloads and developer wiki</title>
+<meta name="description" content="Download the Kform SPEAR SDK and software-in-the-loop simulator for Windows and Linux. Explore the kit, run the camera demo and build C and C++ apps.">
+<link rel="icon" href="kform-icon-black.png" type="image/png">
 <link rel="stylesheet" href="site.css">
 <script src="site.js" defer></script>
 </head>
-<body>
+<body id="top">
 <header><div class="wrap nav">
-<a class="brand" href="#top"><img src="mark.svg" width="36" height="36" alt="">SPEAR</a>
-<nav aria-label="Main"><a href="#downloads">Downloads</a><a href="#start">Quick start</a><a href="#specs">Specs</a><a href="#hardware">Deployment</a></nav>
+<a class="brand" href="#top"><img src="kform-logo-inverse.png" width="116" alt="Kform"><span>SPEAR</span></a>
+<nav aria-label="Main"><a href="#downloads">Downloads</a><a href="#start">Quick start</a><a href="#wiki">Developer wiki</a><a href="#specs">Specs</a><a href="#hardware">Deployment</a></nav>
 <a class="github" href="https://github.com/DDNA-Engineering/Spear-SIL-public"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path fill="currentColor" d="M12 .6a11.6 11.6 0 0 0-3.66 22.6c.6.11.8-.25.8-.56v-2.2c-3.23.7-3.91-1.39-3.91-1.39-.53-1.34-1.29-1.7-1.29-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.8 1.2 1.8 1.2 1.04 1.78 2.72 1.27 3.38.97.1-.75.41-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.46-2.3 1.2-3.1-.12-.3-.52-1.48.12-3.06 0 0 .98-.31 3.2 1.19A11 11 0 0 1 12 6.17a11 11 0 0 1 2.91.38c2.22-1.5 3.2-1.19 3.2-1.19.64 1.58.24 2.76.12 3.06.74.8 1.2 1.83 1.2 3.1 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.23c0 .31.21.68.81.56A11.6 11.6 0 0 0 12 .6Z"/></svg> GitHub ↗</a>
 </div></header>
-<main id="top">
+<main>
+<div class="mast">
 <section class="wrap hero">
 <div>
 <p class="eyebrow"><i></i>Developer release &nbsp; / &nbsp; v1.0.0-rc3</p>
-<h1>SPEAR SDK<br><span>+</span> Simulator</h1>
+<div class="kf-display-frame"><h1>SPEAR SDK<br><span>+</span> Simulator</h1></div>
 </div>
 <div>
-<p class="intro">Build C and C++ applications for SPEAR. Run your code on a virtual Cortex-M33, then deploy it to the board with Ethernet or Wi-Fi HaLow.</p>
+<p class="intro">Build C and C++ apps for Kform SPEAR. Try the motion camera on a virtual Cortex-M33, then run your app on the board over Ethernet or Wi-Fi HaLow.</p>
 <div class="actions"><a class="cta" href="https://github.com/DDNA-Engineering/Spear-SIL-public/releases/download/v1.0.0-rc3/SPEAR-SDK-1.0.0-rc3-Ethernet-HaLow.zip"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download SDK + SIL</a><a class="link" href="#start">Quick start ↓</a></div>
 <p class="meta">Free · Windows &amp; Linux x86-64 · ZIP 4.91 MB</p>
+<a class="guide-link" href="#wiki">Explore the developer wiki ↓</a>
 </div>
 </section>
+</div>
 <section class="wrap block" id="downloads">
 <div class="title"><h2>Downloads</h2><a href="https://github.com/DDNA-Engineering/Spear-SIL-public/releases">Release notes ↗</a></div>
-<p>Choose the connections you need on the physical board. Both kits simulate Ethernet and HaLow.</p>
+<p>Choose by the connections on your physical board. Both kits simulate Ethernet and HaLow. Use a kit below for the demo. GitHub’s source archives contain only the public site and documentation.</p>
 <div class="file"><div><strong>Ethernet + Wi-Fi HaLow</strong><span class="flag">Full kit</span></div><span class="size">v1.0.0-rc3 · 4.91 MB</span><a class="hash" aria-label="Ethernet + Wi-Fi HaLow SHA-256 checksum" href="https://github.com/DDNA-Engineering/Spear-SIL-public/releases/download/v1.0.0-rc3/SPEAR-SDK-1.0.0-rc3-Ethernet-HaLow.zip.sha256">SHA-256</a><a class="zip" href="https://github.com/DDNA-Engineering/Spear-SIL-public/releases/download/v1.0.0-rc3/SPEAR-SDK-1.0.0-rc3-Ethernet-HaLow.zip" aria-label="Download Ethernet + Wi-Fi HaLow ZIP">Download ZIP ↓</a></div>
 <div class="file"><div><strong>Ethernet only</strong></div><span class="size">v1.0.0-rc3 · 3.37 MB</span><a class="hash" aria-label="Ethernet only SHA-256 checksum" href="https://github.com/DDNA-Engineering/Spear-SIL-public/releases/download/v1.0.0-rc3/SPEAR-SDK-1.0.0-rc3-Ethernet.zip.sha256">SHA-256</a><a class="zip" href="https://github.com/DDNA-Engineering/Spear-SIL-public/releases/download/v1.0.0-rc3/SPEAR-SDK-1.0.0-rc3-Ethernet.zip" aria-label="Download Ethernet only ZIP">Download ZIP ↓</a></div>
 </section>
 <section id="start"><div class="wrap block steps">
 <div><p class="eyebrow"><i></i> Quick start</p><h2>Run your first demo</h2>
-<p>All you need is 64-bit Python 3.11 or newer with pip and virtual environment support. The Arm motion demo is precompiled.</p>
-<ol><li>Verify the ZIP against its SHA-256 file, then extract it. Open a terminal inside the extracted SDK folder.</li>
-<li>Run the commands for your operating system. Open <a href="http://127.0.0.1:8766/">the local dashboard ↗</a> once the simulator starts.</li>
-<li>In the running simulator, enter the motion command below. Open <strong>SD card</strong> in the dashboard to see the saved photo.</li></ol></div>
+<p>Use 64-bit Python 3.11 or newer with pip and virtual environment support. The prebuilt Arm demo runs without a compiler or a board.</p>
+<ol><li><a href="https://github.com/DDNA-Engineering/Spear-SIL-public#quick-start">Check the SHA-256 checksum</a>, extract the entire ZIP and open a terminal in the folder containing <code>sdk.py</code>.</li>
+<li>Run the commands for your OS. Open <a href="http://127.0.0.1:8766/api/app/status">app status</a> and refresh. Look for <code>running: true</code> and an increasing <code>frames</code> count.</li>
+<li>Enter the motion command in the running simulator. Wait a second and open <strong>SD card</strong> in the <a href="http://127.0.0.1:8766/">dashboard</a> to see the JPEG. Its filename appears in <code>last_photo</code>.</li></ol></div>
 <div class="terminal">
 <div class="tools"><div role="group" aria-label="Operating system"><button data-os="win" aria-pressed="true">Windows</button><button data-os="linux" aria-pressed="false">Linux</button></div><button class="copy" data-copy="commands">Copy</button></div>
 <div class="code"><div id="shell">PowerShell</div><pre id="commands">python -m venv .venv
 .\.venv\Scripts\python.exe sdk.py verify
 .\.venv\Scripts\python.exe -m pip install -r requirements-arm.txt
 .\.venv\Scripts\python.exe spear.py --arm --halow --port 8766</pre></div>
-<div class="code"><div class="tools">Simulator console <button class="copy" data-copy="motion">Copy</button></div><pre id="motion">motion 0 0 1000 45000 0 0</pre></div>
-<div class="hint">Type <b>quit</b> in the console to stop.</div>
+<div class="code"><div class="tools">Start rotation <button class="copy" data-copy="motion">Copy</button></div><pre id="motion">motion 0 0 1000 45000 0 0</pre></div>
+<div class="code"><div class="tools">Stop rotation <button class="copy" data-copy="reset">Copy</button></div><pre id="reset">motion 0 0 1000 0 0 0</pre></div>
+<div class="hint">Type <b>quit</b> in the simulator console to exit.</div>
 </div></div></section>
+<section class="wrap block" id="wiki">
+<p class="eyebrow wiki-heading"><img src="kform-logo.png" alt="Kform" width="102">Developer wiki</p>
+<div class="title"><h2>Inside the SDK</h2><a href="https://github.com/DDNA-Engineering/Spear-SIL-public#application-api">Application API ↗</a></div>
+<p>The software-in-the-loop simulator (SIL) runs your application on a virtual SPEAR. Both ZIPs include the following files. The board libraries differ by edition.</p>
+<dl class="inventory">
+<div><dt>Run the simulator</dt><dd><code>spear.py</code> starts the dashboard. <code>platform/demo/motion.elf</code> contains the prebuilt Arm demo. The Windows and Linux runtimes live under <code>platform/</code>.</dd></div>
+<div><dt>Build an application</dt><dd><code>sdk.py</code> verifies the kit, creates projects, builds apps and programs a board. <code>platform/board/</code> contains the compiled libraries, linker script and network profile.</dd></div>
+<div><dt>Explore the examples</dt><dd>Under <code>examples/</code>, start with <code>telemetry/app.c</code> for sensor readings, <code>motion/app.cpp</code> for camera triggers or <code>calibration/app.c</code> to compare timing with hardware using <code>calibrate.py</code>.</dd></div>
+<div><dt>Look up the API</dt><dd><code>sdk/include/spear.h</code> defines callbacks and data types. <code>sdk/README.md</code> explains units, storage, timing and network switching. Start with <code>README.md</code> for setup.</dd></div>
+<div><dt>Check the distribution</dt><dd><code>manifest.json</code> lists file hashes for <code>sdk.py verify</code>. Read <code>NOTICES.md</code> and <code>licenses/</code> for component terms.</dd></div>
+</dl>
+<h3>Working with the simulator</h3>
+<details id="controls">
+<summary>How do I take another photo or keep recordings?</summary>
+<p>The motion demo responds to rotation. Send <code>motion 0 0 1000 0 0 0</code> to stop. Wait at least five seconds after the last save, then send <code>motion 0 0 1000 45000 0 0</code> again. Check that <code>saved</code> increases and <code>metrics.save_result</code> is zero.</p>
+<p>For a video, start and stop recording in the dashboard and replay it from <strong>SD card</strong>. To keep files and settings across runs, add <code>--state build/board-1</code> to the launch command from the first run onward. Stop recording before typing <code>quit</code>.</p>
+</details>
+<details id="application">
+<summary>How do I build my first C or C++ app?</summary>
+<p>Quit the demo. Install GCC and G++ on your PATH (MinGW-w64 UCRT on Windows, GCC/G++ with glibc on Linux). Run these commands in the extracted SDK folder. Select your OS in <a href="#start">Quick start</a> to switch the commands here too.</p>
+<div class="terminal">
+<div class="code"><div class="tools"><span id="app-shell">PowerShell</span><button class="copy" data-copy="build-app">Copy</button></div>
+<pre id="build-app">.\.venv\Scripts\python.exe sdk.py init my-app
+.\.venv\Scripts\python.exe sdk.py build my-app
+.\.venv\Scripts\python.exe spear.py --app build/apps/my-app --port 8766</pre></div>
+</div>
+<p>Enter <code>battery 3650</code> in the simulator and refresh <a href="http://127.0.0.1:8766/api/app/status">app status</a>. Look for <code>telemetry</code> and <code>metrics.battery_mv</code> near 3650. Type <code>quit</code>, edit <code>my-app/app.c</code>, then repeat only the build and launch commands.</p>
+<p>For C++, append <code>--example motion</code> to the init command and use a fresh project name throughout. Edit <code>app.cpp</code> in that folder.</p>
+</details>
+<details id="interfaces">
+<summary>How do I switch networks or check timing?</summary>
+<p>Omit <code>--halow</code> for Ethernet. To switch during a run, use <code>--port 80</code> when available and start on Ethernet. Open the <a href="http://127.0.0.1/">dashboard</a>, choose Wi-Fi HaLow under <strong>Connection</strong> and switch. Confirm at <a href="http://127.0.0.2/">127.0.0.2</a> and reconnect streams. Physical boards use their assigned IP addresses.</p>
+<p>Native SIL is for functional checks. With <code>--arm</code>, app status shows estimated Cortex-M33 cycles and overruns under <code>timing</code>. Measure actual timing and radio performance on hardware.</p>
+</details>
+<details id="help">
+<summary>What if setup fails or the dashboard won’t open?</summary>
+<p>If <code>sdk.py</code> is missing, check the ZIP and working directory. If verification fails, extract a fresh copy after checking the checksum. For a missing Python package, repeat the install command using the same virtual environment as the simulator.</p>
+<p>Keep the simulator running and use the numeric address it prints. If port 8766 is busy, change it to 8877 in the command and in both browser URLs. For a missing photo, check <code>metrics.imu_valid</code>, stop recording, then repeat the rotation sequence.</p>
+</details>
+</section>
 <section class="wrap block" id="specs">
 <p class="eyebrow"><i></i>PCBA V02 &nbsp; / &nbsp; Development kit</p>
 <h2>SPEAR specifications</h2>
@@ -81,5 +125,5 @@
 <article><h3>03 &nbsp; Program the board</h3><p>Build a complete firmware image with Arm GNU 13.3.Rel1. Use ST-LINK to program the STM32H563, then connect over the network.</p><a href="https://github.com/DDNA-Engineering/Spear-SIL-public#deploy-to-spear">Board instructions ↗</a></article></div>
 <aside><strong>Before using the radio</strong> &nbsp; The included EU reference configuration is marked <b>Not Certified</b>. Verify the fitted module, region, antenna and approved RF settings before transmitting.</aside>
 </section></main>
-<footer><div class="wrap"><strong>Kform SPEAR</strong><a href="https://github.com/DDNA-Engineering/Spear-SIL-public#distribution-and-support">Terms &amp; notices</a><a href="https://github.com/DDNA-Engineering/Spear-SIL-public/issues">Report an issue ↗</a></div></footer>
+<footer><div class="wrap"><a class="company" href="https://kform.com/"><img src="kform-logo.png" width="102" alt="Kform"></a><a href="#top">Back to top ↑</a><a href="https://github.com/DDNA-Engineering/Spear-SIL-public#distribution-and-support">Terms &amp; notices</a><a href="https://github.com/DDNA-Engineering/Spear-SIL-public/issues">Report an issue ↗</a></div></footer>
 </body></html>

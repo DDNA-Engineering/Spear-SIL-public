@@ -1,8 +1,11 @@
 <div align="center">
 
-<img src="docs/mark.svg" width="64" alt="">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/kform-logo-inverse.png">
+  <img src="docs/kform-logo.png" width="180" alt="Kform">
+</picture>
 
-# SPEAR SDK + SIL
+# Kform SPEAR SDK + SIL
 
 **Build C and C++ applications for Kform SPEAR. Run the same application in simulation and on the board.**
 
@@ -11,6 +14,8 @@
 Windows and Linux x86-64 · Python 3.11+ · C11 and C++17 · STM32H563
 
 </div>
+
+[Developer wiki](wiki/Home.md) · [Inside the kit](#inside-the-kit) · [Quick start](#quick-start) · [Simulator controls](#simulator-controls) · [Troubleshooting](#troubleshooting)
 
 ## Choose your download
 
@@ -23,7 +28,19 @@ Version **1.0.0-rc3** is a release candidate. Both ZIPs contain the SDK, the sof
 
 Both editions simulate both connections. Choose by the **board** you intend to program. Use the named release ZIPs above. GitHub's green Code button and automatically generated source archives contain just this public guide and website.
 
-[Quick start](#quick-start) · [SPEAR specs](#spear-specifications) · [Your first app](#your-first-app) · [API](#application-api) · [Networking](#networking) · [Deployment](#deploy-to-spear) · [Timing](#simulation-and-timing) · [Troubleshooting](#troubleshooting)
+## Inside the kit
+
+Paths below are relative to the extracted SDK folder. Keep the directory structure intact.
+
+| Task | Files in each release ZIP |
+| --- | --- |
+| Set up the kit | `README.md`, `requirements.txt` and `requirements-arm.txt` cover setup and Python dependencies. |
+| Run the [motion demo](#quick-start) | `spear.py` runs the virtual board and dashboard. `platform/demo/motion.elf` is the prelinked Arm demo. `platform/windows-x86_64/` and `platform/linux-x86_64/` hold the host runtimes. |
+| Create [your first app](#your-first-app) | `sdk.py` verifies, creates, builds and flashes projects. Start with `examples/telemetry/app.c` for sensors or `examples/motion/app.cpp` for motion-triggered photos. |
+| Read the [application API](#application-api) | `sdk/include/spear.h` defines the C interface and data types. `sdk/README.md` explains callbacks, units, storage and [networking](#networking). |
+| Check [timing](#simulation-and-timing) | `examples/calibration/app.c` and `calibrate.py` compare a fixed workload with a physical board. |
+| Build for [SPEAR hardware](#deploy-to-spear) | `platform/board/` contains compiled board libraries, the linker script and the edition’s network profile. See [SPEAR specifications](#spear-specifications). |
+| Check files and terms | `manifest.json` holds the file hashes. `NOTICES.md` and `licenses/` cover third-party components. |
 
 ## SPEAR specifications
 
@@ -86,6 +103,19 @@ python3 -m venv .venv &&
 4. Enter `motion 0 0 1000 0 0 0` to stop rotating. Enter `quit` to stop the simulator. Add `--state build/board-1` at launch to keep the virtual SD card and settings across runs.
 
 The initial demo needs no compiler. The pip installation downloads dependencies. In the remaining examples, use `.\.venv\Scripts\python.exe` on Windows or `.venv/bin/python` on Linux wherever you see `python`, or activate the virtual environment.
+
+### Simulator controls
+
+Enter these commands at the running simulator prompt. Refresh [app status](http://127.0.0.1:8766/api/app/status) to read the results.
+
+| Command | Result |
+| --- | --- |
+| `status` | Prints simulated time, frame count, capture errors and the ship request flag in the terminal. |
+| `motion 0 0 1000 45000 0 0` | Triggers the motion example. The first three values are acceleration in mg, the last three are rotation in millidegrees per second. |
+| `motion 0 0 1000 0 0 0` | Stops rotation. Wait at least five seconds after the last save before starting another rotation. |
+| `battery 3650` | Sets the simulated battery voltage to 3650 mV. Read `metrics.battery_mv` after the next sensor update. |
+| `fault camera 1` then `fault camera 0` | Simulates a camera timeout, then restores capture. Enter each command separately. |
+| `quit` | Exits the simulator. Stop any recording in the dashboard first to finalize the file. |
 
 ## Your first app
 
