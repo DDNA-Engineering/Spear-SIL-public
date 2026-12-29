@@ -15,7 +15,7 @@ Windows and Linux x86-64 · Python 3.11+ · C11 and C++17 · STM32H563
 
 </div>
 
-[Developer wiki](wiki/Home.md) · [Inside the kit](#inside-the-kit) · [Quick start](#quick-start) · [Simulator controls](#simulator-controls) · [Troubleshooting](#troubleshooting)
+[Developer wiki](https://github.com/DDNA-Engineering/Spear-SIL-public/wiki) · [Inside the kit](#inside-the-kit) · [Quick start](#quick-start) · [Simulator controls](#simulator-controls) · [Troubleshooting](#troubleshooting)
 
 ## Choose your download
 
